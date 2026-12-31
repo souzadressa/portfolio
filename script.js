@@ -53,7 +53,7 @@ formularioContato.addEventListener("submit", (evento) => {
     return;
   }
 
-  const assunto = encodeURIComponent(`Contato pelo portfólio — ${nome}`);
+  const assunto = encodeURIComponent(`Contato pelo portfólio - ${nome}`);
   const corpo = encodeURIComponent(`Nome: ${nome}\nE-mail: ${email}\n\n${mensagem}`);
   contatoMensagem.textContent = "Abrindo o seu aplicativo de e-mail com a mensagem pronta.";
   window.location.href = `mailto:souzaandressa07@gmail.com?subject=${assunto}&body=${corpo}`;

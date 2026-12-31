@@ -1,4 +1,4 @@
-# Portfólio — Andressa Souza
+# Portfólio de Andressa Souza
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
@@ -8,11 +8,11 @@ Projeto desenvolvido durante a formação em desenvolvimento front-end do Progra
 
 ## Seções
 
-- **Início** — apresentação, localização e disponibilidade para trabalho
-- **01 Projetos** — projetos com descrição, tecnologias e links para os repositórios no GitHub
-- **02 Habilidades** — front-end, ferramentas, dados e tecnologia
-- **03 Sobre mim** — trajetória, experiência e formação
-- **04 Contato** — e-mail, GitHub e LinkedIn
+- **Início**: apresentação, localização e disponibilidade para trabalho
+- **01 Projetos**: projetos com descrição, tecnologias e links para os repositórios no GitHub
+- **02 Habilidades**: front-end, ferramentas, dados e tecnologia
+- **03 Sobre mim**: trajetória, experiência e formação
+- **04 Contato**: e-mail, GitHub e LinkedIn
 
 ## Tecnologias
 
